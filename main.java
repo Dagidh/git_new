@@ -1,4 +1,6 @@
-public class Main {
-    
+//  first git repository practice 
+public class main {
+    public static void main(String[] args) {
+        System.out.println("Hello, World!");
+    }
 }
-//  first git repository practice
